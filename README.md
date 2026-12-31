@@ -85,7 +85,7 @@ processes and lessons learned.
 | ID | Laboratory | Technologies | Status |
 |---|---|---|---|
 | 01 | [Isolated Cybersecurity Home Lab](./01-Isolated-Cybersecurity-Lab/) | VMware, Linux, TCP/IP | ✅ Completed |
-| 02 | Network Traffic Analysis | Wireshark | 📋 Planned |
+| 02 | [Network Traffic Analysis with Wireshark](./02-Wireshark-Network-Traffic-Analysis/) | Wireshark, ARP, ICMP, UDP, NetBIOS | ✅ Completed |
 | 03 | Packet Capture and Analysis | TCPdump | 📋 Planned |
 | 04 | Network Intrusion Detection | Suricata | 📋 Planned |
 | 05 | SIEM Deployment and Monitoring | Wazuh | 📋 Planned |
