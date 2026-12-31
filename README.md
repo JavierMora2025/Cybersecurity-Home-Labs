@@ -15,7 +15,7 @@
 
 My name is Javier Mora, a cybersecurity professional based
 in Costa Rica, currently working as a Technical Customer
-Service Associate at Amazon Web Services (AWS).
+Service Associate at Amazon Web Services (AWS). 
 
 My professional experience has strengthened my analytical,
 technical troubleshooting, problem-solving and communication
