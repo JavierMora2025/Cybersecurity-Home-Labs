@@ -57,6 +57,8 @@ and Security Operations.
 | Cybersecurity Technician - Ethical Hacking | ✅ Completed |
 | Data Analysis Technician | ✅ Completed |
 | AWS Solutions Architect - Associate | 📚 In Progress |
+| AWS AI Practitioner - Foundational | In Progress |
+| CISCO Networking Technician | In Progress |
 
 ---
 
